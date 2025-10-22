@@ -1,0 +1,6 @@
+streamlit
+Pillow
+# Add your model dependencies as needed:
+# tensorflow
+# keras
+# numpy
